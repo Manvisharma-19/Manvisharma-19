@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-🎓 Computer Science undergraduate specializing in **AI & ML** at **VIT Bhopal** (CGPA: 9.05)
+🎓 Computer Science undergraduate specializing in **AI & ML** at **VIT Bhopal** (CGPA: 9.14)
 
 💻 Skilled in Python, C++, Java, Cloud platforms,HTML, SQL and ML-based application development
 
